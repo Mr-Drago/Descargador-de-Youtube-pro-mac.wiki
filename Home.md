@@ -1,0 +1,3 @@
+Puedes descargar videos y audio de YouTube con solo conocer el link del video que quieras, también puedes hacer una cola para descargar varios en una sola descarga o agregar un txt con los links de las canciones e importarlo.
+
+Por otro lado el otro es un extractor de link te da los links que están en una playlist de YouTube y ya con esa te descarga un txt con ellos solo que tienes que crear otro donde solo se encuentren los puros links de las canciones o videos lo exportas a la otra y listo
